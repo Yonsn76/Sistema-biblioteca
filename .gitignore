@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.spec
+
+# Virtualenv
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Configuraciones con datos sensibles
+configuraciones/sesion.json
+configuraciones/pp.json
+configuraciones/user.json
+configuraciones/config.json
+
+# OS
+Thumbs.db
+.DS_Store
